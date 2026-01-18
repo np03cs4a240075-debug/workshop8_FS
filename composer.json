@@ -1,0 +1,13 @@
+{
+    "name": "dipti/workshop8_fs",
+    "description": "workshop8 Student CURD Application",
+    "authors": [
+        {
+            "name": "gdipti7",
+            "email": "diptigiri443@gmail.com"
+        }
+    ],
+    "require": {
+        "jenssegers/blade": "^1.4"
+    }
+}
